@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-0MSGTyaocf2JBf8rnBbXNDFC51Cg0CdGYcjL2muxi2A='; img-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Geometry Acceptance Contract — Fixture review</title>
+<style>:root{--paper:#fff;--ground:#edf0f2;--ink:#15232d;--muted:#52616e;--quiet:#5e6b76;--line:#d4dce1;--strong:#acb9c2;--accent:#345b76;--soft:#e7eef4;--nav:#1e303c;--good:#25604e;--good-bg:#e7f1ed;--bad:#9a3f3c;--bad-bg:#f7e7e6;--warn:#83551a;--warn-bg:#f7eddb;--unknown:#53616e;--unknown-bg:#e9edf0;--mono:ui-monospace,SFMono-Regular,Monaco,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--ground);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}h1,h2,h3,p{margin:0}h1{font-size:49px;line-height:1.03;letter-spacing:-.055em;font-weight:730}h1 span{color:var(--muted)}h2{font-size:25px;line-height:1.15;letter-spacing:-.035em;font-weight:700}h3{font-size:14px;font-weight:680}button,a{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible,.detail:focus-visible{outline:2px solid #356f96;outline-offset:3px}a{text-decoration:none}.skip{position:absolute;left:0;top:0;transform:translateY(-160%);padding:12px;background:var(--paper);color:var(--ink);z-index:5}.skip:focus{transform:none}.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--nav);color:#f5f8fa;padding:13px max(24px,calc((100vw - 1320px)/2));border-bottom:1px solid #40505a}.brand{display:flex;gap:10px;align-items:center;min-width:0}.brand svg{width:34px;height:34px;flex:none;color:#c8e0ed}.brand strong{font-size:17px;letter-spacing:-.03em;display:block;line-height:1.2}.brand span{font-size:11px;color:#c5d2da;display:block;margin-top:3px}nav{display:flex;gap:6px;align-items:center}nav a{padding:8px 12px;font-size:12px;font-weight:610;border-radius:3px;color:#e4ebef}nav a:hover{background:#3c5260}.mode{border:1px solid #637786;white-space:nowrap;color:#f2f7fa;font:11px/1.35 var(--mono);padding:6px 8px;border-radius:3px}main{max-width:1368px;padding:0 24px;margin:auto}.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.9fr);gap:28px;align-items:end;margin:36px 0 18px}.eyebrow{font:600 11px/1.4 var(--mono);color:var(--muted);margin-bottom:9px;letter-spacing:.015em}.dek{font-size:15px;color:var(--muted);margin-top:14px;max-width:68ch}.verdict{border:1px solid var(--line);border-left:4px solid var(--unknown);background:var(--paper);padding:15px 17px;border-radius:0 4px 4px 0}.verdict>span{display:block;font-size:12px;color:var(--muted);font-weight:610}.verdict>strong{display:block;font-size:34px;line-height:1.1;letter-spacing:-.055em;color:var(--unknown);margin:5px 0}.verdict>p{font-size:12.5px;color:var(--muted);line-height:1.45}.verdict.pass{background:var(--good-bg);border-color:#b6d1c4;border-left-color:var(--good)}.verdict.pass>strong{color:var(--good)}.verdict.fail{background:var(--bad-bg);border-color:#e1b7b5;border-left-color:var(--bad)}.verdict.fail>strong{color:var(--bad)}.verdict.hold{background:var(--warn-bg);border-color:#e3cfac;border-left-color:var(--warn)}.verdict.hold>strong{color:var(--warn)}.state-counts{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}.state-count{font:600 10.5px/1.4 var(--mono);background:#ffffff95;border:1px solid var(--line);border-radius:3px;padding:4px 6px;color:var(--ink)}.boundary-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:13px 15px;margin:0 0 27px;font-size:12.5px;color:var(--muted)}.boundary-bar strong{color:var(--ink);font-weight:650}.boundary-bar p{margin-top:3px}.boundary-bar button,.back{background:var(--paper);border:1px solid var(--strong);border-radius:4px;min-height:34px;padding:8px 11px;font-size:12px;font-weight:620}.boundary-bar button:disabled{color:#63717b;background:#e8ecef;border-color:#cdd5da}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}.section-note{font-size:12px;color:var(--muted);margin-top:5px}.tag{color:var(--muted);font:11px/1.4 var(--mono);white-space:nowrap}main>section{margin:29px 0 35px;scroll-margin-top:8px}.measurement-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.metric-card{min-width:0;padding:15px 15px 13px;border:1px solid var(--line);border-top:3px solid var(--strong);border-radius:4px;background:var(--paper)}.metric-card.pass{border-top-color:var(--good)}.metric-card.fail{border-top-color:var(--bad)}.metric-card.hold,.metric-card.unknown{border-top-color:var(--warn)}.card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:12px}.metric-card h3{font-size:15px;line-height:1.25}.metric-value{font-size:26px;line-height:1.12;font-weight:690;letter-spacing:-.04em;overflow-wrap:anywhere;word-break:normal;font-variant-numeric:tabular-nums}.metric-value small{font:500 13px/1.3 var(--mono);color:var(--muted)}.metric-card p{font-size:12px;color:var(--muted);margin-top:8px}.data-line{display:flex;align-items:baseline;justify-content:space-between;gap:13px;border-top:1px solid var(--line);padding:8px 0;font-size:12px;color:var(--muted);min-width:0}.data-line:first-child{border-top:0}.data-line strong{font:600 12px/1.4 var(--mono);text-align:right;color:var(--ink);overflow-wrap:anywhere;min-width:0}.metric-table{margin-top:8px}.metric-note{background:var(--soft);border-left:3px solid var(--accent);margin-top:11px;padding:11px 13px;font-size:12px;color:var(--ink)}.badge{font:620 10px/1.4 var(--mono);padding:4px 7px;border-radius:3px;white-space:nowrap;border:1px solid var(--line);color:var(--unknown);background:var(--unknown-bg)}.badge.pass{color:var(--good);background:var(--good-bg);border-color:#b6d1c4}.badge.fail{color:var(--bad);background:var(--bad-bg);border-color:#e1b7b5}.badge.hold{color:var(--warn);background:var(--warn-bg);border-color:#e3cfac}.workspace{display:grid;grid-template-columns:minmax(284px,.85fr) minmax(0,1.25fr);border:1px solid var(--line);border-radius:4px;background:var(--paper);min-height:380px}.index{border-right:1px solid var(--line);min-width:0}.index-top{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px}.index-top span{font:11px/1.3 var(--mono);color:var(--muted)}.filters{display:flex;gap:4px;flex-wrap:wrap;padding:0 12px 10px}.filters button{border:1px solid transparent;background:transparent;color:var(--muted);border-radius:4px;min-height:34px;font-size:12px;font-weight:610;padding:6px 9px}.filters button[aria-pressed=true]{color:var(--accent);border-color:#b6c9d7;background:var(--soft)}.filters button:hover{background:var(--soft)}.selection-note{padding:0 14px 6px;color:var(--muted);font-size:11.5px}.selection-note:empty{display:none}.list-head{display:flex;justify-content:space-between;gap:6px;background:#f1f4f6;padding:8px 14px;font:600 11px/1.4 var(--mono);color:var(--muted);border-block:1px solid var(--line)}.check-row{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:center;gap:8px;width:100%;min-height:76px;background:var(--paper);border:0;border-bottom:1px solid var(--line);text-align:left;position:relative;padding:12px 14px}.check-row[aria-pressed=true]{background:var(--soft)}.check-row[aria-pressed=true]:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent)}.check-row:hover{background:#f2f5f7}.check-row:focus-visible{outline-offset:-3px}.check-row strong{font-size:13px;font-weight:650;display:block;overflow-wrap:anywhere}.check-row small{font-size:11.5px;display:block;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}.detail{padding:18px;min-width:0;scroll-margin-top:10px}.detail-title{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin:14px 0}.detail-title h3{font-size:22px;line-height:1.15;letter-spacing:-.03em}.detail-callout{border-left:3px solid var(--unknown);background:var(--unknown-bg);padding:11px 12px;margin:12px 0;font-size:12.5px}.detail-callout.pass{border-color:var(--good);background:var(--good-bg)}.detail-callout.fail{border-color:var(--bad);background:var(--bad-bg)}.detail-callout.hold{border-color:var(--warn);background:var(--warn-bg)}.detail-rows{margin-top:12px;border:1px solid var(--line);border-radius:4px;padding:0 12px}.detail-note{color:var(--muted);font-size:12px;margin-top:13px}.empty-note{padding:16px;font-size:12px;color:var(--muted)}.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.scope-grid article{border:1px solid var(--line);border-radius:4px;background:var(--paper);padding:15px;min-width:0}.scope-grid h3{font-size:15px;margin-bottom:9px}.scope-grid article p{font-size:12.5px;color:var(--muted);margin-bottom:9px}.scope-grid article p:last-child{margin:0}.small{font-size:12px;color:var(--muted)}.alias{font-family:var(--mono)}footer{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:14px 0 23px;color:var(--muted);font-size:11px}
+@media(max-width:990px){.measurement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace{grid-template-columns:1fr}.index{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:640px){.mast{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:6px;padding:10px 12px}.brand svg{width:27px;height:27px}.brand strong{font-size:15px}.brand span{font-size:10px}.mode{font-size:10px;padding:6px}.mast nav{grid-row:2;grid-column:1/-1;justify-content:space-between;border-top:1px solid #526776;padding-top:2px;gap:3px}nav a{display:flex;align-items:center;min-height:44px;min-width:44px;padding:7px 9px;font-size:11.5px}main{padding:0 12px}.hero{grid-template-columns:1fr;gap:14px;margin:24px 0 14px}h1{font-size:38px}.dek{font-size:13px;margin-top:10px}.verdict{padding:12px}.verdict>strong{font-size:29px}.boundary-bar{align-items:stretch;flex-direction:column;padding:11px;margin-bottom:20px}.boundary-bar button,.back{min-height:44px;min-width:44px}.section-head{align-items:start;flex-wrap:wrap;gap:6px}h2{font-size:21px}main>section{margin:22px 0 26px}.measurement-grid,.scope-grid{grid-template-columns:1fr}.metric-card{padding:13px}.metric-value{font-size:23px}.filters{padding:0 8px 8px}.filters button{min-height:44px;min-width:44px;padding:6px 8px}.check-row{padding:12px 10px}.detail{padding:13px 10px}.detail-title h3{font-size:19px}.scope-grid article{padding:13px}footer{display:block}footer span{display:block;margin-top:5px}}
+@media(max-width:345px){main{padding:0 10px}.mast{padding:9px 10px}.brand strong{font-size:14px}.mode{font-size:9px}h1{font-size:34px}.check-row{gap:5px}.filters button{padding:6px 7px}}
+
+.decision-binding{margin-top:11px;padding:10px 0 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.decision-binding .data-line{padding:5px 0;border-top:0}.decision-binding p{margin-top:6px;font-size:12px}.receipt-reasons{padding:8px 0 12px}.receipt-reasons .data-line:last-child{border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to geometry review</a>
+<header class="mast">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l12 7v12l-12 7-12-7V10zM4 10l12 7 12-7M16 17v12M9 13v-6l12 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><div><strong>Geometry Contract</strong><span>Acceptance evidence review</span></div></div>
+  <nav aria-label="Report sections"><a href="#metrics">Measurements</a><a href="#checks">Checks</a><a href="#scope">Scope</a></nav>
+  <span class="mode">Offline fixture</span>
+</header>
+<main id="main">
+ <div class="hero">
+  <div><p class="eyebrow">Geometry acceptance / Recorded comparison</p><h1>Inspect the geometry.<br><span>Not just the file.</span></h1><p class="dek">Compare declared dimensions, eligible volume evidence, topology and protected local references. Unsupported checks stay unknown.</p></div>
+  <aside id="verdict" class="verdict"><span>Fixture decision</span><strong id="verdict-word">HOLD</strong><p id="verdict-detail"></p><div id="decision-binding" class="decision-binding"></div><div id="state-counts" class="state-counts"></div></aside>
+ </div>
+ <div class="boundary-bar"><div><strong>Acceptance is a bounded fixture check, not certification.</strong><p>Not a manufacturing, engineering, structural, printability or solid-quality assessment. No model is promoted or modified.</p></div><button type="button" disabled>Accept / export unavailable</button></div>
+ <section id="metrics" aria-labelledby="metrics-title">
+  <div class="section-head"><div><p class="eyebrow">01 / Recorded metrics</p><h2 id="metrics-title">Recorded policy measurements &amp; topology</h2><p class="section-note">Policy observations only. Metres (m), cubic metres (m³) and explicit unitless counts. Unknown is never zero.</p></div><span class="tag">Fixture evidence</span></div>
+  <div id="measurement-grid" class="measurement-grid"></div>
+  <div id="metric-note" class="metric-note"></div>
+ </section>
+ <section id="checks" aria-labelledby="checks-title">
+  <div class="section-head"><div><p class="eyebrow">02 / Contract checks</p><h2 id="checks-title">Review each requirement</h2><p class="section-note">Separate preserved, changed and unverified observations. The summary does not replace the individual checks.</p></div><span id="total-checks" class="tag"></span></div>
+  <div class="workspace">
+   <section class="index" aria-label="Contract check ledger">
+    <div class="index-top"><h3>Policy check ledger</h3><span id="count-shown" role="status"></span></div>
+    <div class="filters" role="group" aria-label="Filter checks">
+     <button type="button" data-filter="all" aria-pressed="true" aria-controls="check-list">All</button>
+     <button type="button" data-filter="attention" aria-pressed="false" aria-controls="check-list">Needs review</button>
+     <button type="button" data-filter="pass" aria-pressed="false" aria-controls="check-list">Passed</button>
+    </div>
+    <p id="selection-note" role="status" class="selection-note"></p>
+    <div class="list-head"><span>Requirement</span><span>Policy result</span></div>
+    <div id="check-list"></div>
+   </section>
+   <section id="check-detail" class="detail" tabindex="-1" aria-label="Selected geometry check"></section>
+  </div>
+ </section>
+ <section id="scope" aria-labelledby="scope-title">
+  <div class="section-head"><div><p class="eyebrow">03 / Evidence binding</p><h2 id="scope-title">Scope &amp; limits</h2></div></div>
+  <div class="scope-grid">
+   <article><h3>Declared reference</h3><div id="scope-identities"></div></article>
+   <article><h3>Receipt evidence boundary</h3><div id="receipt-detail"></div><p id="binding-note"></p><p>Fixture evidence refers only to the selected object and its bounded analytic checks. Unsupported topology, missing observations, or ambiguous transformations are not approved by default.</p></article>
+  </div>
+ </section>
+ <footer><span>Geometry Contract · Offline synthetic evidence</span><span>Read-only · No raw model or coordinates · No external action</span></footer>
+</main>
+<noscript>This local report uses JavaScript to present synthetic geometry evidence. No asset, external source or action is connected.</noscript>
+<script id="geometry-model" type="application/json">{"schema":"geometry-gate.composed-public.v1","mode":"offline_fixture","verdict":"FAIL","live_ready":false,"authorized":false,"source_authenticated":false,"engineering_certified":false,"manufacturing_certified":false,"contract_alias":"CTR-832fe3cbec911ba8753d","baseline":{"artifact_alias":"ART-d4504b6c7ffc7ecd67b7","dimensions_m":["0.25","0.5","0.75"],"volume_m3":"0.046875","dimension_bounds_m":[["0.25","0.25"],["0.5","0.5"],["0.75","0.75"]],"volume_bounds_m3":["0.046875","0.046875"],"topology":{"boundary_edges":0,"components":1,"degenerate_faces":0,"duplicate_faces":0,"inconsistent_orientation_edges":0,"non_manifold_edges":0,"non_manifold_vertices":0,"triangle_count":8,"vertex_count":6}},"candidate":{"artifact_alias":"ART-501283c3bcddde03c0a5","dimensions_m":["0.25","0.5","0.75"],"volume_m3":"0.09375","dimension_bounds_m":[["0.25","0.25"],["0.5","0.5"],["0.75","0.75"]],"volume_bounds_m3":["0.046875","0.046875"],"topology":{"boundary_edges":0,"components":1,"degenerate_faces":0,"duplicate_faces":0,"inconsistent_orientation_edges":0,"non_manifold_edges":0,"non_manifold_vertices":0,"triangle_count":12,"vertex_count":8}},"checks":[{"check_alias":"CHK-bbb14026f5534e00a47b","node_alias":null,"rule_label":"Declared contract","status":"PASS","reason_label":"The declared synthetic fixture contract is valid.","category":"global"},{"check_alias":"CHK-01fdfe61bf6e0fce4650","node_alias":null,"rule_label":"Baseline artifact binding","status":"PASS","reason_label":"The selected artifact matches the exact fixture binding.","category":"global"},{"check_alias":"CHK-b0fa8a39ee0d173a5236","node_alias":null,"rule_label":"Baseline static geometry","status":"PASS","reason_label":"Supported static indexed geometry was measured.","category":"global"},{"check_alias":"CHK-45e968c4fb3f81796fde","node_alias":null,"rule_label":"Baseline indexed topology","status":"PASS","reason_label":"One eligible closed, oriented indexed component was observed. This is not solid certification.","category":"global"},{"check_alias":"CHK-2e04aa0c0133ee9af65d","node_alias":null,"rule_label":"Baseline dimension range","status":"PASS","reason_label":"Recorded axis extents are within their declared interval bounds.","category":"global"},{"check_alias":"CHK-ea3440535cfaf4420cf1","node_alias":null,"rule_label":"Baseline eligible volume range","status":"PASS","reason_label":"Eligible volume magnitude is within the declared interval.","category":"global"},{"check_alias":"CHK-94150dd10688af0f7635","node_alias":null,"rule_label":"Candidate artifact binding","status":"PASS","reason_label":"The selected artifact matches the exact fixture binding.","category":"global"},{"check_alias":"CHK-88d74c4c517ed6426953","node_alias":null,"rule_label":"Candidate static geometry","status":"PASS","reason_label":"Supported static indexed geometry was measured.","category":"global"},{"check_alias":"CHK-0db7202ad7424fc0cdbc","node_alias":null,"rule_label":"Candidate indexed topology","status":"PASS","reason_label":"One eligible closed, oriented indexed component was observed. This is not solid certification.","category":"global"},{"check_alias":"CHK-7c78e811a9ff7a672498","node_alias":null,"rule_label":"Candidate dimension range","status":"PASS","reason_label":"Recorded axis extents are within their declared interval bounds.","category":"global"},{"check_alias":"CHK-c9a0633581c57d14f1ed","node_alias":null,"rule_label":"Candidate eligible volume range","status":"FAIL","reason_label":"Eligible volume magnitude is outside the declared interval.","category":"global"},{"check_alias":"CHK-83ca0369047715a91bdf","node_alias":null,"rule_label":"Selected node inventory","status":"PASS","reason_label":"The recorded static node inventory is preserved.","category":"global"},{"check_alias":"CHK-7bc4f790d157dd30e816","node_alias":null,"rule_label":"Declared mesh-change scope","status":"PASS","reason_label":"The declared mesh-change scope is consistent with the selected fixture.","category":"global"},{"check_alias":"CHK-f872220445db234006a9","node_alias":"NOD-3e1074eaac45cb7bdc6d","rule_label":"Protected node hierarchy","status":"PASS","reason_label":"The selected node hierarchy is preserved.","category":"protected"},{"check_alias":"CHK-359d07fa8a169429989a","node_alias":"NOD-3e1074eaac45cb7bdc6d","rule_label":"Protected local transform","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-8535d690ff901541ecce","node_alias":"NOD-3e1074eaac45cb7bdc6d","rule_label":"Protected world transform","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-7c20e376885895199992","node_alias":"NOD-3e1074eaac45cb7bdc6d","rule_label":"Protected local pivot / origin","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-c8522232abb746eeac72","node_alias":"NOD-3e1074eaac45cb7bdc6d","rule_label":"Protected indexed mesh identity","status":"PASS","reason_label":"The selected indexed mesh identity is preserved.","category":"protected"},{"check_alias":"CHK-1a5b1f02916233b770bb","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected node hierarchy","status":"PASS","reason_label":"The selected node hierarchy is preserved.","category":"protected"},{"check_alias":"CHK-ffecff3efffa48ab4252","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected local transform","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-f8534e3866b261f8ec67","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected world transform","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-c8f47abc046fe81703e0","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected local pivot / origin","status":"PASS","reason_label":"The selected protected transform or local origin is preserved.","category":"protected"},{"check_alias":"CHK-516ea02fc3c819cafa5b","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected indexed mesh identity","status":"PASS","reason_label":"The declared selected mesh change matches the fixture allowance.","category":"protected"},{"check_alias":"CHK-ad78e15eea9c8fb9e735","node_alias":"NOD-56ce8d2ee4fc4cb218fb","rule_label":"Protected world bounds","status":"PASS","reason_label":"The recorded world-bounds edit is confined to the declared fixture scope.","category":"protected"}],"tolerance":{"length_m":"1e-08","matrix_abs":"1e-08","volume_m3":"1e-08"},"identity_mode":"opaque_per_view","numeric_display_mode":"exact_decimal_text","policy_verdict":"FAIL","certified":false,"receipt":{"verdict":"FAIL","policy_verdict":"FAIL","reason_label":"The current exact receipt inventory records a policy failure.","required_checks":24,"recorded_checks":24,"verified_checks":24,"pass_checks":23,"fail_checks":1,"hold_checks":0,"scope_alias":"EVSCOPE-ec3c383aee28b81b23da","baseline_revision_alias":"EVBASELINE-3291c106d32839c2a858","candidate_revision_alias":"EVCANDIDATE-eaf31be865e2daff6183","attempt_alias":"EVATTEMPT-b0fe0f99000057ab264c","contract_alias":"EVCONTRACT-df605845eeee8dcac692","receipt_inventory_alias":"EVRECEIPTS-a5cfad36765bcd0cc490","reason_counts":[{"label":"Receipt-bound passing policy observation","count":23},{"label":"Receipt-bound failing policy observation","count":1}],"metrics_current":true}}</script>
+<script>"use strict";
+(()=>{
+ const m=JSON.parse(document.getElementById("geometry-model").textContent),$=id=>document.getElementById(id);
+ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
+ const makeButton=(txt,cls)=>{const b=el("button",cls,txt);b.type="button";return b};
+ const badge=s=>el("span","badge "+s.toLowerCase(),s);
+ const textNumber=n=>n===null?"Unknown":String(n);
+ const value=(n,unit)=>n===null?"Unknown":String(n)+(unit?" "+unit:"");
+ const range=(v,unit)=>v===null?"Unknown":String(v[0])+" – "+String(v[1])+" "+unit;
+ const valueAt=(side,i)=>side.dimensions_m===null?null:side.dimensions_m[i];
+ const rangeAt=(side,i)=>side.dimension_bounds_m===null?null:side.dimension_bounds_m[i];
+ const identity=a=>a===null?"Unknown":a;
+ const descriptions={
+   PASS:"All required recorded fixture checks passed. This does not certify a solid, a manufacturing part, or a real model.",
+   FAIL:"At least one recorded constraint failed. A failing check is not overridden by successful measurements elsewhere.",
+   HOLD:"Required observations are missing, unsupported, or not eligible. No successful acceptance can be inferred."
+ };
+ const reasons={
+   PASS:"The selected fixture observation satisfies this rule.",
+   FAIL:"The recorded observation violates this fixture rule.",
+   HOLD:"This check is not established. Missing or unsupported evidence cannot pass."
+ };
+ const order={FAIL:0,HOLD:1,PASS:2};
+ const counts=Object.fromEntries(Object.keys(order).map(s=>[s,m.checks.filter(x=>x.status===s).length]));
+ $("verdict").className="verdict "+m.verdict.toLowerCase();$("verdict-word").textContent=m.verdict;$("verdict-detail").textContent=descriptions[m.verdict];
+ rows($("decision-binding"),[["Policy comparison",m.policy_verdict],["Receipt verdict",m.receipt.verdict],
+  ["Verified receipts",String(m.receipt.verified_checks)+" / "+String(m.receipt.required_checks)]]);
+ $("decision-binding").append(el("p","",m.receipt.reason_label));
+ for(const s of ["PASS","FAIL","HOLD"]){$("state-counts").append(el("span","state-count",counts[s]+" policy "+s))}
+ function rows(where,values){
+   for(const [k,v] of values){const d=el("div","data-line");d.append(el("span","",k),el("strong","",v));where.append(d)}
+ }
+ function card(label,main,unit,details,note){
+   const d=el("article","metric-card"),h=el("div","card-heading");h.append(el("h3","",label),el("span","tag","Recorded"));d.append(h);
+   const v=el("div","metric-value",textNumber(main));if(main!==null&&unit)v.append(el("small",""," "+unit));d.append(v);
+   const table=el("div","metric-table");rows(table,details);d.append(table);
+   if(note)d.append(el("p","",note));$("measurement-grid").append(d)
+ }
+ for(const [i,axis] of ["X","Y","Z"].entries()){
+   card(axis+" extent",valueAt(m.candidate,i),"m",[
+    ["Baseline read",value(valueAt(m.baseline,i),"m")],
+    ["Candidate allowed range",range(rangeAt(m.candidate,i),"m")],
+    ["Baseline allowed range",range(rangeAt(m.baseline,i),"m")],
+    ["Declared length tolerance",value(m.tolerance===null?null:m.tolerance.length_m,"m")]
+   ],"Candidate extent (recorded, not a coordinate or a model preview).")
+ }
+ card("Eligible volume magnitude",m.candidate.volume_m3,"m³",[
+   ["Baseline read",value(m.baseline.volume_m3,"m³")],
+   ["Candidate allowed range",range(m.candidate.volume_bounds_m3,"m³")],
+   ["Baseline allowed range",range(m.baseline.volume_bounds_m3,"m³")],
+   ["Declared volume tolerance",value(m.tolerance===null?null:m.tolerance.volume_m3,"m³")]
+ ],"Magnitude of a measured signed volume for one eligible closed oriented indexed component. Not a certified solid or union volume.");
+ // Each projected topology field is a validated bounded numeric counter;
+ // null fields remain unknown, not zero. No vertices or coordinates shown.
+ const topologyLabels={
+  vertex_count:"Indexed vertices",triangle_count:"Triangles",boundary_edges:"Boundary edges",
+  non_manifold_edges:"Nonmanifold edges",non_manifold_vertices:"Nonmanifold vertices",
+  duplicate_faces:"Duplicate faces",degenerate_faces:"Degenerate faces",
+  inconsistent_orientation_edges:"Orientation defects",components:"Components"
+ };
+ const topo=el("article","metric-card"),th=el("div","card-heading");
+ th.append(el("h3","","Topology observations"),el("span","tag","Baseline → candidate"));topo.append(th);
+ const topoTable=el("div","metric-table");
+ if(m.baseline.topology!==null||m.candidate.topology!==null){
+  for(const [k,label] of Object.entries(topologyLabels)){
+   const b=m.baseline.topology===null?null:m.baseline.topology[k],c=m.candidate.topology===null?null:m.candidate.topology[k];
+   rows(topoTable,[[label,textNumber(b)+" → "+textNumber(c)]]);
+  }
+ }else rows(topoTable,[["Measured counters","Unknown"]]);
+ topo.append(topoTable,el("p","","Indexed topology observations only; not manifold-solid certification."));
+ $("measurement-grid").append(topo);
+ const preserved=el("article","metric-card");const ph=el("div","card-heading");ph.append(el("h3","","Protected references"),el("span","tag","Status counts"));preserved.append(ph);
+ const selectedRefs=m.checks.filter(x=>x.category==="protected");
+ if(!selectedRefs.length)preserved.append(el("p","","No protected-reference check was recorded."));
+ else{
+  const kinds=new Map();
+  for(const c of selectedRefs){
+   if(!kinds.has(c.rule_label))kinds.set(c.rule_label,{PASS:0,FAIL:0,HOLD:0});
+   kinds.get(c.rule_label)[c.status]++;
+  }
+  for(const [label,counts] of kinds)rows(preserved,[[label,["PASS","FAIL","HOLD"].map(s=>counts[s]+" "+s).join(" · ")]]);
+ }
+ preserved.append(el("p","","Local pivot and mesh identity results refer to protected fixture references. No coordinates or raw model bytes are shown."));
+ $("measurement-grid").append(preserved);
+ $("metric-note").textContent=(m.receipt.metrics_current?
+  "Current receipt inventory binds the policy observations. ":
+  "Receipt verification is incomplete or not current. Displayed policy observations are not current receipt-proven acceptance. ")+"A null extent or volume is Unknown. Declared intervals use the stated tolerance; eligible volume magnitude does not certify solid validity.";
+ $("total-checks").textContent=m.checks.length+" recorded check"+(m.checks.length===1?"":"s");
+ let selected=[...m.checks].sort((a,b)=>order[a.status]-order[b.status])[0]||null,filter="all",rowMap=new Map();
+ const filters=[...document.querySelectorAll("[data-filter]")];
+ function matches(c){return filter==="all"||filter==="attention"&&c.status!=="PASS"||filter==="pass"&&c.status==="PASS"}
+ function choose(c){selected=c;drawRows();drawDetail();if(window.matchMedia("(max-width:990px)").matches){$("check-detail").focus({preventScroll:true});$("check-detail").scrollIntoView({block:"start",behavior:"auto"})}else{const b=rowMap.get(c.check_alias);if(b)b.focus({preventScroll:true})}}
+ function back(){const b=selected&&rowMap.get(selected.check_alias)||filters.find(x=>x.dataset.filter===filter)||filters[0];if(b){b.focus({preventScroll:true});b.scrollIntoView({block:"nearest",behavior:"auto"})}}
+ function drawRows(){
+  rowMap=new Map();$("check-list").replaceChildren();
+  const visible=m.checks.filter(matches).sort((a,b)=>order[a.status]-order[b.status]);
+  $("count-shown").textContent=visible.length+" / "+m.checks.length+" shown";
+  $("selection-note").textContent=selected&&!matches(selected)?"Selected check is outside this filter; detail remains pinned.":"";
+  for(const c of visible){
+   const b=makeButton("","check-row"),copy=el("div","");
+   b.setAttribute("aria-pressed",String(selected===c));b.setAttribute("aria-controls","check-detail");
+   copy.append(el("strong","",c.rule_label),el("small","",c.node_alias===null?"No node binding":c.node_alias),el("small","",c.reason_label));
+   b.append(copy,badge(c.status));b.addEventListener("click",()=>choose(c));rowMap.set(c.check_alias,b);$("check-list").append(b)
+  }
+  if(!visible.length)$("check-list").append(el("p","empty-note","No checks match this view."))
+ }
+ function drawDetail(){
+  const d=$("check-detail");d.replaceChildren();
+  if(!selected){d.append(el("p","empty-note","No requirement result is established."));return}
+  const c=selected,b=makeButton("← Back to check ledger","back");b.addEventListener("click",back);d.append(b);
+  const heading=el("div","detail-title"),copy=el("div","");
+  copy.append(el("p","small alias",c.check_alias),el("h3","",c.rule_label));heading.append(copy,badge(c.status));d.append(heading);
+  d.append(el("p","detail-callout "+c.status.toLowerCase(),reasons[c.status]));
+  const detail=el("div","detail-rows");
+  rows(detail,[["Recorded requirement",c.rule_label],["Check alias",c.check_alias],["Protected node alias",identity(c.node_alias)],["Policy observation",c.reason_label],["Matrix tolerance",value(m.tolerance===null?null:m.tolerance.matrix_abs,"")]]);
+  d.append(detail,el("p","detail-note",c.status==="HOLD"?"Unknown or ineligible evidence is not a passing check. No inverse conclusion is established.":"This policy result is limited to the exact fixture rule. Receipt evidence is summarized separately; no per-node alias association or action authority is inferred."));
+ }
+ for(const f of filters)f.addEventListener("click",()=>{filter=f.dataset.filter;for(const other of filters)other.setAttribute("aria-pressed",String(other===f));drawRows()});
+ rows($("scope-identities"),[["Contract alias",identity(m.contract_alias)],["Baseline artifact alias",identity(m.baseline.artifact_alias)],["Candidate artifact alias",identity(m.candidate.artifact_alias)],["Actual action authority","None"],["Engineering / manufacturing certification","None"]]);
+ rows($("receipt-detail"),[["Receipt scope alias",m.receipt.scope_alias],["Attempt alias",m.receipt.attempt_alias],["Receipt contract alias",m.receipt.contract_alias],
+  ["Baseline revision alias",m.receipt.baseline_revision_alias],["Candidate revision alias",m.receipt.candidate_revision_alias],
+  ["Receipt inventory alias",identity(m.receipt.receipt_inventory_alias)],
+  ["Recorded receipts",String(m.receipt.recorded_checks)+" / "+String(m.receipt.required_checks)],
+  ["Verified receipts",String(m.receipt.verified_checks)+" / "+String(m.receipt.required_checks)]]);
+ const reasonsBlock=el("div","receipt-reasons");
+ for(const r of m.receipt.reason_counts)rows(reasonsBlock,[[r.label,String(r.count)]]);
+ $("receipt-detail").append(reasonsBlock);
+ $("binding-note").textContent=m.contract_alias===null?"No exact validated contract binding is established; acceptance is not available.":"Displayed policy and receipt aliases use separate opaque domains. Their relationship is established by the selected core fixture binding, not by comparing aliases. Raw files, digests, geometry and pivot coordinates are not embedded.";
+ drawRows();drawDetail();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,475 @@
+{
+  "authorized": false,
+  "certified": false,
+  "evidence": {
+    "action_authorized": false,
+    "attempt_alias": "gg-attempt-531e3c28ed7afb23ffa70ff7f62fcd038ee518edcd4234a96911b26f932b7e25",
+    "baseline": {
+      "dimensions_m": null,
+      "topology": null,
+      "volume_m3": null
+    },
+    "baseline_revision_alias": "gg-baseline-a16b889c507df1fc0992ba6a6b9bcd6b7ff042d73cc618abcc7dabf9fa3b88e2",
+    "candidate": {
+      "dimensions_m": null,
+      "topology": null,
+      "volume_m3": null
+    },
+    "candidate_revision_alias": "gg-candidate-6182a178daef04975c7f0af7535203e7183466364bbfe3275451fbc3926023a0",
+    "checks": [
+      {
+        "check_alias": "gg-check-79cff20e19fd66b476d3baa5694ca2a36dc46b552d76fdfc7e26efef19ebd716",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-e1e49184d3b781ea3d4ee58203f795bfec92c6894ede0545a0b9ec307b110dfd",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-4e4dcb887f4943217f552b6c1787f5866d74f995087f0a0368412657dc792368",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-518dd874f8bcf05414ad6b2826b2dd6185658b8b1cc230ce1510192729014dfd",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-8a2210b2964fbb267e4f0f916a5a705d2ad800be64f75d62a07065fbdd90a632",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-1e5c7b90f14efb9e96bc2d9047db9e175f46e31fba9b0eaa8487f3b546eac4ee",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-7053ad3fa37caf88b63fa40fd451f7e4a52ae160c90c4422f5b0b795ad28cfa9",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-db61559d7aab4eddc7bcaab070f9f9e18776f042cc219d59fddf25fac00ebccf",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-f3188bfc40f24d3fc36fa83022c6e7bf6b43c16f436ab3cdb902cd4e84488876",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-e1a55dbbdbdd2125bbd4c1a5010900bf3fb132a82a634abff0aacd1bea58c257",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-949734c7c9ad050edb0be6c363459951cf3ccccf24b2a7fc855d41d6b88f0b3d",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-07089798b59478ca63202c915bb20a10a5b9b9ef3f0bed1eef9a6165dc267477",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-da7f7f9b4906a2bc9729a84bf50400a80195f33d65180bf79fa9f2ffd316dd5f",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-9ff83a30db420dc44ec83aa235e9e45c4caa6df3d709e0ad05c962cfe82204f3",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-d6a083f40156fe34fdcff3c3a971231864bf6631ea7376d83734a45129baba7c",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-2277a067d445daa02a77007542ea42d7036d89d9187e5bd4635986ce3edf6e38",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-8676d639ee4302f3c682ad21a4ef6ce90642ea8d3c73f8df3c35a5b27b1cf167",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-ef18b843f7bb79c05017c5c1314dfd629724b8a212c51dcdc0c0525ad5521446",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-943f0397d2159605284731c85dc20c0e5ae0472de6f1902eb8fd1283e1bd579c",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-7e09d56bfe60c2ae729ff0feac584d6ae74f743f395fe3fb079886c5fca25ef3",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-d375a4308ea84d581b5b0465bee140b95ca2cc79b4672bc0e503e3e890ae3909",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-32dfe0e7245cbe7949ef32bbcd2e27a5a5c1fd965a5692bdd6827b71010a210a",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-6d38116cc40098fe80036ccce63c85edff799c93b05739d462ec60dad102181f",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-8dc43ea275909ae67a78b92f6ad32f8eb4d6492c99f6ef0b4a7e6fd4514f5366",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-45ecfd1f5f7c5e012645eb17900bcc786bb128201bfac66a294551e1dc9495a7",
+        "node_alias": null,
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-61b81c536ea2181a5df71a986b909a33f1a557183fc5b3defa88be345b31d5d0",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-40e4a19ffb03ed99b6f53affa1377c6a18dfb6cc41e4a99f3e2f4ce120b01bb5",
+        "node_alias": "gg-node-f8ff07b22146ceec72057b06a045deff947743b5aba3fc5583bdd5516236c91b",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-e9664e2bc7f56a7fb444ec41d51c5f416eafe87bdd98ec4beda108e6a6d91abc",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-9b4e59f0832d3ec55b37619296bd3a9ae407ba07ab6363665c3da2340bcc887b",
+        "node_alias": "gg-node-f8ff07b22146ceec72057b06a045deff947743b5aba3fc5583bdd5516236c91b",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-29eb18bbadae3008c8373d4f45a5761afb6b4dfb7eb9bda1f44c13618444c039",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-c21d979a487ea2497ac61a7157f935177cb0772ea4e901cf28656645d949a7cc",
+        "node_alias": "gg-node-f8ff07b22146ceec72057b06a045deff947743b5aba3fc5583bdd5516236c91b",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-36844ff5799565e7c7177132361beba5c0d3ebc1e648c4d6c2775fe7ada86b7a",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-c3134a4b5d9e92755ae875be5cca9586d48f1d52045652817fc4cfa9fee7529b",
+        "node_alias": "gg-node-f8ff07b22146ceec72057b06a045deff947743b5aba3fc5583bdd5516236c91b",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-1cec42dfec2e81fad918c03a0126b67b731ba9d743f5b40c10aa4d9fad7ac7f8",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-9489300287107c7d3b63be74a333cae84fe962312b98c5da64c200da62afb2c9",
+        "node_alias": "gg-node-f8ff07b22146ceec72057b06a045deff947743b5aba3fc5583bdd5516236c91b",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-87fc18dbe6a6b9ea2f90c34b43a8caed66b75d19a9f8ffc68edf133d0ffc1a72",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-6b34a7e851bb8421d400f08ed8ae4250d67192ea997548a1fc70f34532f6b0b7",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-e9664e2bc7f56a7fb444ec41d51c5f416eafe87bdd98ec4beda108e6a6d91abc",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-a46b961424de3538812b0312a20681f232f18de71c393233ae6f40c52b388594",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-29eb18bbadae3008c8373d4f45a5761afb6b4dfb7eb9bda1f44c13618444c039",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-a2c25977a10623f93c44face1a6b4ba5860e2d26f7f0f569e25d1adecdb10a29",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-36844ff5799565e7c7177132361beba5c0d3ebc1e648c4d6c2775fe7ada86b7a",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-dafe83c1e26ca916d8af0fc9d186b3832030d3e08b1d25c855aba5c9fd0d5fe7",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-1cec42dfec2e81fad918c03a0126b67b731ba9d743f5b40c10aa4d9fad7ac7f8",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-a9321167a1c53e70e3d99dcdf6ec268b3605e070b6c0e97e946c8e8a3230be87",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-87fc18dbe6a6b9ea2f90c34b43a8caed66b75d19a9f8ffc68edf133d0ffc1a72",
+        "status": "HOLD"
+      },
+      {
+        "check_alias": "gg-check-90c761bb6dba97e063b7622ae72935e0a5d93d5e75050c6af4c238183cd56189",
+        "node_alias": "gg-node-e654462bab17784f6505698d20e0169167b71f30ce96098b69af88fa12222568",
+        "reason": "evidence_stale",
+        "rule_alias": "gg-rule-387f21705a534c83258298d3a3defee151607d567f1833beb88dfcc48440b803",
+        "status": "HOLD"
+      }
+    ],
+    "contract_alias": "gg-contract-e32d92bcf1e401bfb2451c510bc2bbb8dd5033feae5cc83a191dd6028c99b220",
+    "engineering_certified": false,
+    "fail_checks": 0,
+    "hold_checks": 24,
+    "live_ready": false,
+    "manufacturing_certified": false,
+    "mode": "offline_fixture",
+    "owner_authenticated": false,
+    "pass_checks": 0,
+    "policy_verdict": "PASS",
+    "reason": "evidence_stale",
+    "receipt_inventory_alias": null,
+    "recorded_checks": 24,
+    "required_checks": 24,
+    "schema": "geometry-gate.evidence-public.v1",
+    "scope_alias": "gg-scope-23f2e908c76ec561b849659190ae81e0e1e155aefdc1998f747cf86bd05a258b",
+    "simulated": true,
+    "source_authenticated": false,
+    "verdict": "HOLD",
+    "verified_checks": 0
+  },
+  "mode": "offline_fixture",
+  "policy": {
+    "authorized": false,
+    "baseline": {
+      "artifact_alias": "artifact:8f8cc8df9ee9d54215e05aa383e2a2a6",
+      "dimension_bounds_m": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.75,
+          0.75
+        ]
+      ],
+      "dimensions_m": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_bounds_m3": [
+        0.09375,
+        0.09375
+      ],
+      "volume_m3": 0.09375
+    },
+    "candidate": {
+      "artifact_alias": "artifact:48a1039cd3911e0404eb359c7ba054cf",
+      "dimension_bounds_m": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.75,
+          0.75
+        ]
+      ],
+      "dimensions_m": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_bounds_m3": [
+        0.09375,
+        0.09375
+      ],
+      "volume_m3": 0.09375
+    },
+    "checks": [
+      {
+        "check_alias": "check:7549374048e3799f7b4136263cd6967f",
+        "node_alias": null,
+        "reason": "contract_valid",
+        "rule_id": "contract",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:19e87cf6f01d0253573bc80ac05677fe",
+        "node_alias": null,
+        "reason": "artifact_binding_matched",
+        "rule_id": "baseline_binding",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:4bb39b07b06790b0c587f9916d98c079",
+        "node_alias": null,
+        "reason": "static_geometry_measured",
+        "rule_id": "baseline_geometry",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:79effbcc3a46f034e03ffd1c42441309",
+        "node_alias": null,
+        "reason": "indexed_closed_component_observed",
+        "rule_id": "baseline_topology",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:7a30b3062f01071cc1c5d1701279885a",
+        "node_alias": null,
+        "reason": "dimension_bounds_match",
+        "rule_id": "baseline_dimensions",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:3021dd44313abc1052676a0d0d48a9a3",
+        "node_alias": null,
+        "reason": "volume_bounds_match",
+        "rule_id": "baseline_volume",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:9fb9379cae14c388a774831944021902",
+        "node_alias": null,
+        "reason": "artifact_binding_matched",
+        "rule_id": "candidate_binding",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:3417266452302a502adaf029ccdfe4ad",
+        "node_alias": null,
+        "reason": "static_geometry_measured",
+        "rule_id": "candidate_geometry",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:95ed50ae5c8e1d39d097852a1ebc5479",
+        "node_alias": null,
+        "reason": "indexed_closed_component_observed",
+        "rule_id": "candidate_topology",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:15ef833951f1cfc38e791e94c0b83883",
+        "node_alias": null,
+        "reason": "dimension_bounds_match",
+        "rule_id": "candidate_dimensions",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:41d191d1731f2f671db9f7ccf293ab49",
+        "node_alias": null,
+        "reason": "volume_bounds_match",
+        "rule_id": "candidate_volume",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:831cc679da639529f64b67551ac810e5",
+        "node_alias": null,
+        "reason": "static_node_inventory_preserved",
+        "rule_id": "node_inventory",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:ff4034feec0fa7ecd5679665356cfbab",
+        "node_alias": null,
+        "reason": "declared_mesh_scope_valid",
+        "rule_id": "allowance_inventory",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:dfc20bcee34313d9f5668a67568503fc",
+        "node_alias": "node:3f4f2305d980848eb348e6c5d3cf7474",
+        "reason": "hierarchy_preserved",
+        "rule_id": "node_hierarchy",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:c78678f8373406b341080d6486e57004",
+        "node_alias": "node:3f4f2305d980848eb348e6c5d3cf7474",
+        "reason": "transform_preserved",
+        "rule_id": "local_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:b86aea7ed199c657395661401d1b5182",
+        "node_alias": "node:3f4f2305d980848eb348e6c5d3cf7474",
+        "reason": "transform_preserved",
+        "rule_id": "world_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:ebaf895c4f1d5dd3ac1e48df0ead1c64",
+        "node_alias": "node:3f4f2305d980848eb348e6c5d3cf7474",
+        "reason": "transform_preserved",
+        "rule_id": "pivot_origin",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:beeca35281149538862fb620b8dc0a0f",
+        "node_alias": "node:3f4f2305d980848eb348e6c5d3cf7474",
+        "reason": "mesh_identity_preserved",
+        "rule_id": "mesh_identity",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:de720615f410a252075d0714812320f4",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "hierarchy_preserved",
+        "rule_id": "node_hierarchy",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:2e9502ac1df38a9d62eaa7e2bae985a7",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "transform_preserved",
+        "rule_id": "local_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:28a32c6fd00ea1ec66b7095312a62a6b",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "transform_preserved",
+        "rule_id": "world_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:0b81f08c9bf144a57ac7873c019c94f4",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "transform_preserved",
+        "rule_id": "pivot_origin",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:ed74a5ad4b209573b765fb6090688d0f",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "mesh_identity_preserved",
+        "rule_id": "mesh_identity",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:8572c980305d856d7caeebd5df0ee071",
+        "node_alias": "node:f6d172eca8b08f7c89f7e105ca91ae89",
+        "reason": "world_bounds_preserved",
+        "rule_id": "world_bounds",
+        "status": "PASS"
+      }
+    ],
+    "contract_alias": "contract:370c60b70397c2b8aba7dc588ba0b584",
+    "engineering_certified": false,
+    "live_ready": false,
+    "manufacturing_certified": false,
+    "mode": "offline_fixture",
+    "schema": "geometry-gate.public-report.v1",
+    "source_authenticated": false,
+    "tolerance": {
+      "length_m": 1e-08,
+      "matrix_abs": 1e-08,
+      "volume_m3": 1e-08
+    },
+    "verdict": "PASS"
+  },
+  "schema": "geometry-gate.composed-public.v1",
+  "verdict": "HOLD"
+}

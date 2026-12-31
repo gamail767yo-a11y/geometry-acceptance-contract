@@ -1,0 +1,29 @@
+1
+00:00:00,000 --> 00:00:04,875
+One scale error can ruin an export. Measure the actual triangles.
+
+2
+00:00:04,875 --> 00:00:10,167
+Run the mixed batch in Python. It generates six original fixture
+pairs.
+
+3
+00:00:10,167 --> 00:00:16,417
+Two pass, three fail, and one holds. Exit zero means a report, not
+approval.
+
+4
+00:00:16,417 --> 00:00:22,500
+The scale is a thousand times too large. Changed volume and lost pivot
+fail independently.
+
+5
+00:00:22,500 --> 00:00:27,750
+Four open boundary edges leave eligible volume unknown. Hold instead
+of guessing.
+
+6
+00:00:27,750 --> 00:00:36,250
+Open the local HTML report. Reproduce the fixture from the README.
+Offline checks, never engineering certification.
+

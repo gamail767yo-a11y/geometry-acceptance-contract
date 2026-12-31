@@ -1,0 +1,257 @@
+{
+  "actual_owner_approval": false,
+  "authorized": false,
+  "certified": false,
+  "counts": {
+    "FAIL": 0,
+    "HOLD": 0,
+    "PASS": 2
+  },
+  "declared_input_bytes": 5616,
+  "elapsed_us": 168150,
+  "engineering_certified": false,
+  "item_count": 2,
+  "items": [
+    {
+      "check_counts": {
+        "FAIL": 0,
+        "HOLD": 0,
+        "PASS": 24
+      },
+      "declared_input_bytes": 2693,
+      "declared_label": "unchanged",
+      "elapsed_us": 132141,
+      "failed_or_held_checks": [],
+      "item_alias": "pair-0fe82fa3daa60730",
+      "measurements": {
+        "baseline": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "candidate": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "delta": {
+          "dimensions_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 0,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 0,
+            "vertex_count": 0
+          },
+          "volume_m3": 0.0
+        }
+      },
+      "ordinal": 1,
+      "pivot_status": "PASS",
+      "reason": "independently_recomputed_fixture_gate",
+      "receipts": {
+        "required": 24,
+        "verified": 24
+      },
+      "verdict": "PASS",
+      "verified_input_bytes": 2693
+    },
+    {
+      "check_counts": {
+        "FAIL": 0,
+        "HOLD": 0,
+        "PASS": 24
+      },
+      "declared_input_bytes": 2923,
+      "declared_label": "decorative-width-change",
+      "elapsed_us": 35610,
+      "failed_or_held_checks": [],
+      "item_alias": "pair-2e0efff6c5d91c57",
+      "measurements": {
+        "baseline": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "candidate": {
+          "declared_dimension_bounds_m": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.1875,
+            0.1875
+          ],
+          "dimensions_m": [
+            0.5,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.1875
+        },
+        "delta": {
+          "dimensions_m": [
+            0.25,
+            0.0,
+            0.0
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 0,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 0,
+            "vertex_count": 0
+          },
+          "volume_m3": 0.09375
+        }
+      },
+      "ordinal": 2,
+      "pivot_status": "PASS",
+      "reason": "independently_recomputed_fixture_gate",
+      "receipts": {
+        "required": 24,
+        "verified": 24
+      },
+      "verdict": "PASS",
+      "verified_input_bytes": 2923
+    }
+  ],
+  "manufacturing_certified": false,
+  "mode": "offline_fixture",
+  "schema": "geometry-gate.batch-public.v1",
+  "source_authenticated": false,
+  "timing_scope": "actual_local_selected_batch_diagnostic_before_export",
+  "verdict": "PASS",
+  "verified_input_bytes": 5616,
+  "verified_input_items": 2,
+  "version": "0.2"
+}

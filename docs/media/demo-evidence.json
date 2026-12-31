@@ -1,0 +1,20 @@
+{
+  "actual_command": "python3 -m geometry_gate.batch demo --scenario-set mixed --output ./demo-run",
+  "authorized": false,
+  "counts": {
+    "FAIL": 3,
+    "HOLD": 1,
+    "PASS": 2
+  },
+  "engineering_certified": false,
+  "invocation_wall_ms": 403,
+  "mode": "offline_fixture",
+  "prior_browser_capture_note": "A separate real browser capture of the prior exact released mixed fixture report. Its elapsed timing belongs to the prior run.",
+  "prior_browser_capture_sha256": "fd7e5365ab30bd3eb8b372df7400894f3d295ee225f8e386e22a409bc684f83c",
+  "report_sha256": "1b060e05d3e98fca11907d9254f370828877ddc8cdcd10cf07b889385e83d650",
+  "reported_diagnostic_us": 228925,
+  "reported_verdict": "HOLD",
+  "returncode": 0,
+  "source_authenticated": false,
+  "verified_input_bytes": 16582
+}

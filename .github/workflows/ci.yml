@@ -1,0 +1,33 @@
+name: Offline regression
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Offline unit and DOM regression
+        run: python -m unittest discover -s tests -v
+      - name: Own mixed and all-pass CLI fixtures
+        shell: bash
+        run: |
+          python -m geometry_gate.batch demo --scenario-set mixed --output "$RUNNER_TEMP/geometry-mixed" > "$RUNNER_TEMP/geometry-mixed.json"
+          python -m geometry_gate.batch demo --scenario-set all-pass --output "$RUNNER_TEMP/geometry-pass" > "$RUNNER_TEMP/geometry-pass.json"
+          python -c 'import json,os,pathlib; p=pathlib.Path(os.environ["RUNNER_TEMP"]); m=json.loads((p/"geometry-mixed"/"report"/"batch-report.json").read_text()); a=json.loads((p/"geometry-pass"/"report"/"batch-report.json").read_text()); assert m["verdict"]=="HOLD" and a["verdict"]=="PASS"'

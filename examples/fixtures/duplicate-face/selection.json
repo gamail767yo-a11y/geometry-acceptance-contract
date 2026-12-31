@@ -1,0 +1,21 @@
+{
+  "contract_fingerprint": "6df7c6900f4e5a982116e79620dec47211eeba6b6395b7e85e2587b5f9032040",
+  "files": {
+    "baseline.glb": {
+      "sha256": "26616b3ce8a7f0bf2c04238181a5fe5e1efd9dcc61d77de9b0def27823eb36cf",
+      "size_bytes": 864
+    },
+    "candidate.glb": {
+      "sha256": "3da8f3c7c45c42b45648dd108e6197f060a9f947bb007fb406f9a2274c6ebd21",
+      "size_bytes": 872
+    },
+    "contract.json": {
+      "sha256": "76c6189bc22fd4c4e9685fbebd6adffb154beb439f8abe8fe1604e630c8fe759",
+      "size_bytes": 965
+    }
+  },
+  "mode": "offline_fixture",
+  "scenario": "duplicate-face",
+  "schema": "geometry-gate.selected-fixture.v1",
+  "source_kind": "original_decorative_fixture"
+}

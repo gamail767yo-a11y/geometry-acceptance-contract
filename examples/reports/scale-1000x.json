@@ -1,0 +1,503 @@
+{
+  "authorized": false,
+  "certified": false,
+  "evidence": {
+    "action_authorized": false,
+    "attempt_alias": "gg-attempt-7625821e49b80906e31f67e242a001df629632e0f1cb6d262504e5c28d27651a",
+    "baseline": {
+      "dimensions_m": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_m3": 0.09375
+    },
+    "baseline_revision_alias": "gg-baseline-f48ef1b1aea357645e76592be2a9e9c2a85aa7139657dacf0a58e274fc051fb0",
+    "candidate": {
+      "dimensions_m": [
+        250.0,
+        500.0,
+        750.0
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_m3": 93750000.0
+    },
+    "candidate_revision_alias": "gg-candidate-4f8422ae5344f1f6f0bdd51a5f52a42e5099c9af27c137fa443d859060d85f61",
+    "checks": [
+      {
+        "check_alias": "gg-check-2e037329ff143931227ddc635f5510e59a9bd34d752e91301cfa94cca433436e",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-45a18ae345119830998a9711cadb70690cf6f66524f52d3ef570aa5c96e51fc3",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-407fb80ee8da275f0537707790064bb234a95e9fd64cceee4307e47e594db5e0",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-3597d232316ebfb7221beb83d066cfdcddb8571ca4a3dbf38017f53c7e86fda6",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-fba707728e4bdc6b6f7cfdd2377f8540547af5307e443418a31c6c2ef6a4ed96",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-39418cdb8c561499637910714f0ae1c385298d3fdddc1d0518a4c04ecdaa8add",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-b1df968ddc50fa1fc6b6bcd01bfc9d1aa81fd737a34e005d3ff8790e08d551dd",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-0ec84afd59a0b3104338fdde0f126914f20e626bb6bf1cbb2768369a4160e4db",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-d7735d6f25c89877203055cf54a0c80ae763b0503fa965d734da05d0b16dfa2f",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-d255cc4a10a02a24dbc940a6a4380205d21b060a919e3512c9eb7b3139948735",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-f3d6da3202c18d60dad3fa67cb6b5865979d4dfb0e565cb84678a291e5677984",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-d10c3495a6bcdbff840523af750a4545bc272ca017972347735200746801f804",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-e9c72d9e4a24b56554f9f404c42fad0c9583d0b4d054411b4ebb0d08fa4664f8",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-368976255f746569e30659d7a13ea601c5a0b099b0033e47e598e95e912e69ce",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-5d64c0ce5cf54e57de58b8b4f6e3f494da2d73136064df6b59b9472a3e1da299",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-ef422e6303674207bd1b2e2f50b79639957df0f0c38bea964cba8b090e249244",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-61c52b830def219b81d320b3353ad9946853b7aae47a4f12fedf60ff37f7daeb",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-5cae3718371df4dc33367f4b9d2a3b7e18bfbca143000671015446c33c57d354",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-a1eb7709281d68ce96bae8706e8557d56e7bc79af03c19709be95d9024a81c1d",
+        "node_alias": null,
+        "reason": "policy_check_failed",
+        "rule_alias": "gg-rule-973bb2d14887f2f9f2827ad70083bb861600d5fe0307c81e4d93255d347c5758",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "gg-check-0d6f113cc3f21df64336de9a9776ccf6b1e290279d7dc60836e37b2b96038827",
+        "node_alias": null,
+        "reason": "policy_check_failed",
+        "rule_alias": "gg-rule-26f5b56de2a0b271b9224eae53ff76027e638ecb6342a2ca17bf41d76d1b738e",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "gg-check-abf949d779cb43351e6bb23651de93119a0d5fa79327bc8cf90d42b589adcdf4",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-291b3e1b4354ee67b3b269a2504828c8bedc8bca17945585414177b53194c64b",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-5704021d2c009b3388821b06f2624cf479baa1200c994f9e9769e8f496988f21",
+        "node_alias": null,
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-c2c006b43f464a16afaa1a4ce60449e0a6ca51807b92dddea66a60ee1302ab18",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-c6bb42b65be6492d064e19ea22660675ae2c0a007a59e8dbad434fa1561daf37",
+        "node_alias": "gg-node-7531f20071538baeb39d7fc80c73c7b044bfd186d27b293fef404f68344e5de3",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-32163d6d6918fd5d043c945eafb3d8175ad7b1632445b447a602f9e8fdb8d171",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-8b72c404da79f775b742a4a8c6724f96c8acdc78955de0c8d916a387f1daa44b",
+        "node_alias": "gg-node-7531f20071538baeb39d7fc80c73c7b044bfd186d27b293fef404f68344e5de3",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-e297c694179f1ab31b62a20c080848ca58e565c3697d0fad505c5bbec2d2a526",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-ddff16df514e7806607018b2a20778f55c34558afb65114f12653c6d4b224fcb",
+        "node_alias": "gg-node-7531f20071538baeb39d7fc80c73c7b044bfd186d27b293fef404f68344e5de3",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-6e1ba8606e8ba98397268c92246b0577da79e564d46295811f606f2bb2a8530f",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-8e86b74055fe3cba339d8247e9956c3ff05879e7a88ed030e97395e7d68044f4",
+        "node_alias": "gg-node-7531f20071538baeb39d7fc80c73c7b044bfd186d27b293fef404f68344e5de3",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-24fb303b3691315611cdc3d3e52147ed043dea71f96011ff498765d05cb7b2e6",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-825f0a2f0063aa50586b1dca6dac459651a14f6a2907964351049d56706e2b0f",
+        "node_alias": "gg-node-7531f20071538baeb39d7fc80c73c7b044bfd186d27b293fef404f68344e5de3",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-f3cabc9a6676d24f2196482e10cbef9d5185fe88cb5ecf48e45fa3d8267059f1",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-3df3347ebd119f863c958eff4c0238e468444303ba440e81c0a7cadec9d69028",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-32163d6d6918fd5d043c945eafb3d8175ad7b1632445b447a602f9e8fdb8d171",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-618460ec62a0a4aba03e171e596085d62923b3039ee52e3c94892e9ad3650e51",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_failed",
+        "rule_alias": "gg-rule-e297c694179f1ab31b62a20c080848ca58e565c3697d0fad505c5bbec2d2a526",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "gg-check-11bd4b837c6eba6236ca90139a61d9065c47834285a2a8dc9b32bcb8103e40ff",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_failed",
+        "rule_alias": "gg-rule-6e1ba8606e8ba98397268c92246b0577da79e564d46295811f606f2bb2a8530f",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "gg-check-ef64103589d0fe90fc620d2d881f6983e98cb6dd5f17ae997754beb9df3742c3",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-24fb303b3691315611cdc3d3e52147ed043dea71f96011ff498765d05cb7b2e6",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-5206da2866781e4589810143b38f5b41a313147491116f51f522a4a8d668f8ec",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_bound",
+        "rule_alias": "gg-rule-f3cabc9a6676d24f2196482e10cbef9d5185fe88cb5ecf48e45fa3d8267059f1",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "gg-check-342d8308e68bd333cc593b5986a86fc82d83581c692f20dd3a26ff78048ea5d2",
+        "node_alias": "gg-node-44ed42aef0efbf040b98bfac889f63df7df344e2b40fbaaea2f249851efb83c0",
+        "reason": "policy_check_failed",
+        "rule_alias": "gg-rule-5ce275cc8fb0ba0834ee1231987195aa0b3753a2eb3678b725ceafcf55e75383",
+        "status": "FAIL"
+      }
+    ],
+    "contract_alias": "gg-contract-f055b54ae195a992a877a64ef89ea8c07928dc4dc343ad2b94a95a609f19efbb",
+    "engineering_certified": false,
+    "fail_checks": 5,
+    "hold_checks": 0,
+    "live_ready": false,
+    "manufacturing_certified": false,
+    "mode": "offline_fixture",
+    "owner_authenticated": false,
+    "pass_checks": 19,
+    "policy_verdict": "FAIL",
+    "reason": "policy_failure",
+    "receipt_inventory_alias": "gg-receipts-9d83bfcf214a3f880e43e68876613630a201ee8928f8e6007b9b980fa615c001",
+    "recorded_checks": 24,
+    "required_checks": 24,
+    "schema": "geometry-gate.evidence-public.v1",
+    "scope_alias": "gg-scope-f46c088675bbf0526421379fa5da58d51db7be05cf6b66fa082aee535de1d681",
+    "simulated": true,
+    "source_authenticated": false,
+    "verdict": "FAIL",
+    "verified_checks": 24
+  },
+  "mode": "offline_fixture",
+  "policy": {
+    "authorized": false,
+    "baseline": {
+      "artifact_alias": "artifact:6eee7ac05f7946dfdd167473bf516ff0",
+      "dimension_bounds_m": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.75,
+          0.75
+        ]
+      ],
+      "dimensions_m": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_bounds_m3": [
+        0.09375,
+        0.09375
+      ],
+      "volume_m3": 0.09375
+    },
+    "candidate": {
+      "artifact_alias": "artifact:f9af050008eb95d98eaaf81072274afd",
+      "dimension_bounds_m": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.75,
+          0.75
+        ]
+      ],
+      "dimensions_m": [
+        250.0,
+        500.0,
+        750.0
+      ],
+      "topology": {
+        "boundary_edges": 0,
+        "components": 1,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "triangle_count": 12,
+        "vertex_count": 8
+      },
+      "volume_bounds_m3": [
+        0.09375,
+        0.09375
+      ],
+      "volume_m3": 93750000.0
+    },
+    "checks": [
+      {
+        "check_alias": "check:82c90d7dab5c03906f5de306929fa384",
+        "node_alias": null,
+        "reason": "contract_valid",
+        "rule_id": "contract",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:b3917b058771cacce20b4a22fb9be57d",
+        "node_alias": null,
+        "reason": "artifact_binding_matched",
+        "rule_id": "baseline_binding",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:b4719a0642767293ee934ee51d186ef5",
+        "node_alias": null,
+        "reason": "static_geometry_measured",
+        "rule_id": "baseline_geometry",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:3f06c1bdff96e2d9fdaf30968152ae3c",
+        "node_alias": null,
+        "reason": "indexed_closed_component_observed",
+        "rule_id": "baseline_topology",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:154afc7436906e66eea1d6b0dfbc7a0e",
+        "node_alias": null,
+        "reason": "dimension_bounds_match",
+        "rule_id": "baseline_dimensions",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:9ac02748a323c6a2bae4f2bef12459e1",
+        "node_alias": null,
+        "reason": "volume_bounds_match",
+        "rule_id": "baseline_volume",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:6d093c351e5526b16d492efa8f71d5c5",
+        "node_alias": null,
+        "reason": "artifact_binding_matched",
+        "rule_id": "candidate_binding",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:5cf9aaf7c1557513308a409af7ba6c5d",
+        "node_alias": null,
+        "reason": "static_geometry_measured",
+        "rule_id": "candidate_geometry",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:3c635d246e5fa1d42d3ae1c583c53c32",
+        "node_alias": null,
+        "reason": "indexed_closed_component_observed",
+        "rule_id": "candidate_topology",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:99a2e2b35bd5ca68297eb8ddc78a2955",
+        "node_alias": null,
+        "reason": "dimension_bounds_exceeded",
+        "rule_id": "candidate_dimensions",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "check:1f13f7b4d3f67ff88910c50998dd5ed5",
+        "node_alias": null,
+        "reason": "volume_bounds_exceeded",
+        "rule_id": "candidate_volume",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "check:190fa6a48c975ae3d39844656af7cf64",
+        "node_alias": null,
+        "reason": "static_node_inventory_preserved",
+        "rule_id": "node_inventory",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:b4def2230520e6ee36697dbb0badc1cc",
+        "node_alias": null,
+        "reason": "declared_mesh_scope_valid",
+        "rule_id": "allowance_inventory",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:c0bca4f9ddb13367ef5b0c7c0dab6a7f",
+        "node_alias": "node:59fae8f31db30282c0bc0d3e150e4cec",
+        "reason": "hierarchy_preserved",
+        "rule_id": "node_hierarchy",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:1e0be1a9e6836bb26fb257f57549c5a8",
+        "node_alias": "node:59fae8f31db30282c0bc0d3e150e4cec",
+        "reason": "transform_preserved",
+        "rule_id": "local_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:664deb35d5eb86a24bf7129c8916b517",
+        "node_alias": "node:59fae8f31db30282c0bc0d3e150e4cec",
+        "reason": "transform_preserved",
+        "rule_id": "world_transform",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:add92174570d07afbb4c85ea4bc40a2a",
+        "node_alias": "node:59fae8f31db30282c0bc0d3e150e4cec",
+        "reason": "transform_preserved",
+        "rule_id": "pivot_origin",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:fbdc43b9a8a01bd7017164bda1e194af",
+        "node_alias": "node:59fae8f31db30282c0bc0d3e150e4cec",
+        "reason": "mesh_identity_preserved",
+        "rule_id": "mesh_identity",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:b2615303e3f3c4dcbe5a5ef776103e0a",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "hierarchy_preserved",
+        "rule_id": "node_hierarchy",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:a1db370580f4eeeb64084635f293b911",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "transform_changed",
+        "rule_id": "local_transform",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "check:c7d3e762166113bcdac296cbd36445e0",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "transform_changed",
+        "rule_id": "world_transform",
+        "status": "FAIL"
+      },
+      {
+        "check_alias": "check:a58e15c2fc22de79cefb809f8ba022a2",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "transform_preserved",
+        "rule_id": "pivot_origin",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:7ee80097278e92e3f052edb6599cdf2b",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "mesh_identity_preserved",
+        "rule_id": "mesh_identity",
+        "status": "PASS"
+      },
+      {
+        "check_alias": "check:0da915db586edc3f8533097f9d35e3f9",
+        "node_alias": "node:34378fe5b5c278dc9c30a7811fb35bb0",
+        "reason": "world_bounds_changed",
+        "rule_id": "world_bounds",
+        "status": "FAIL"
+      }
+    ],
+    "contract_alias": "contract:a537a092464b25a3ddf4d8931254e17d",
+    "engineering_certified": false,
+    "live_ready": false,
+    "manufacturing_certified": false,
+    "mode": "offline_fixture",
+    "schema": "geometry-gate.public-report.v1",
+    "source_authenticated": false,
+    "tolerance": {
+      "length_m": 1e-08,
+      "matrix_abs": 1e-08,
+      "volume_m3": 1e-08
+    },
+    "verdict": "FAIL"
+  },
+  "schema": "geometry-gate.composed-public.v1",
+  "verdict": "FAIL"
+}

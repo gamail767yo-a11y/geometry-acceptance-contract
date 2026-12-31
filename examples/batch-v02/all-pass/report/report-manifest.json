@@ -1,0 +1,1 @@
+{"files":{"batch-preview.html":{"sha256":"a3dbdd61860c5d55a8164332bae80646cd40f76c5e3e076a61e02cc929d71648","size_bytes":13430},"batch-report.json":{"sha256":"df3f88e63ea227fbc6f45fd1ec17e8c116b6febf39b26463a62c58e6c483bb39","size_bytes":6200}},"mode":"offline_fixture","schema":"geometry-gate.batch-report-export.v1","verdict":"PASS"}

@@ -1,0 +1,455 @@
+{
+  "actual_owner_approval": false,
+  "authorized": false,
+  "certified": false,
+  "counts": {
+    "FAIL": 2,
+    "HOLD": 0,
+    "PASS": 1
+  },
+  "declared_input_bytes": 8095,
+  "elapsed_us": 172345,
+  "engineering_certified": false,
+  "item_count": 3,
+  "items": [
+    {
+      "check_counts": {
+        "FAIL": 0,
+        "HOLD": 0,
+        "PASS": 24
+      },
+      "declared_input_bytes": 2693,
+      "declared_label": "unchanged",
+      "elapsed_us": 96908,
+      "failed_or_held_checks": [],
+      "item_alias": "pair-af17b6976c545eb7",
+      "measurements": {
+        "baseline": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "candidate": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "delta": {
+          "dimensions_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 0,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 0,
+            "vertex_count": 0
+          },
+          "volume_m3": 0.0
+        }
+      },
+      "ordinal": 1,
+      "pivot_status": "PASS",
+      "reason": "independently_recomputed_fixture_gate",
+      "receipts": {
+        "required": 24,
+        "verified": 24
+      },
+      "verdict": "PASS",
+      "verified_input_bytes": 2693
+    },
+    {
+      "check_counts": {
+        "FAIL": 5,
+        "HOLD": 0,
+        "PASS": 19
+      },
+      "declared_input_bytes": 2685,
+      "declared_label": "pivot-loss",
+      "elapsed_us": 45671,
+      "failed_or_held_checks": [
+        {
+          "node_alias": "node:8e2c17195efbccc700a94d15f42be531",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "local_transform",
+          "rule_label": "Protected local transform",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:8e2c17195efbccc700a94d15f42be531",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "world_transform",
+          "rule_label": "Protected world transform",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:8e2c17195efbccc700a94d15f42be531",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "pivot_origin",
+          "rule_label": "Protected local pivot / origin",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:df95b077bab0f4d551260ab6a54126af",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "local_transform",
+          "rule_label": "Protected local transform",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:df95b077bab0f4d551260ab6a54126af",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "pivot_origin",
+          "rule_label": "Protected local pivot / origin",
+          "status": "FAIL"
+        }
+      ],
+      "item_alias": "pair-d5d0e6bba4426616",
+      "measurements": {
+        "baseline": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "candidate": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "delta": {
+          "dimensions_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 0,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 0,
+            "vertex_count": 0
+          },
+          "volume_m3": 0.0
+        }
+      },
+      "ordinal": 2,
+      "pivot_status": "FAIL",
+      "reason": "independently_recomputed_fixture_gate",
+      "receipts": {
+        "required": 24,
+        "verified": 24
+      },
+      "verdict": "FAIL",
+      "verified_input_bytes": 2685
+    },
+    {
+      "check_counts": {
+        "FAIL": 5,
+        "HOLD": 0,
+        "PASS": 19
+      },
+      "declared_input_bytes": 2717,
+      "declared_label": "scale-1000x",
+      "elapsed_us": 29429,
+      "failed_or_held_checks": [
+        {
+          "node_alias": null,
+          "reason": "dimension_bounds_exceeded",
+          "reason_label": "At least one measured axis extent is outside its declared interval.",
+          "rule": "candidate_dimensions",
+          "rule_label": "Candidate dimension range",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": null,
+          "reason": "volume_bounds_exceeded",
+          "reason_label": "Eligible volume magnitude is outside the declared interval.",
+          "rule": "candidate_volume",
+          "rule_label": "Candidate eligible volume range",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:c5bdbe6680fa04927df529adafa95046",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "local_transform",
+          "rule_label": "Protected local transform",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:c5bdbe6680fa04927df529adafa95046",
+          "reason": "transform_changed",
+          "reason_label": "The selected protected transform or local origin changed.",
+          "rule": "world_transform",
+          "rule_label": "Protected world transform",
+          "status": "FAIL"
+        },
+        {
+          "node_alias": "node:c5bdbe6680fa04927df529adafa95046",
+          "reason": "world_bounds_changed",
+          "reason_label": "The selected protected world bounds changed outside the allowed scope.",
+          "rule": "world_bounds",
+          "rule_label": "Protected world bounds",
+          "status": "FAIL"
+        }
+      ],
+      "item_alias": "pair-53b157e602946917",
+      "measurements": {
+        "baseline": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 0.09375
+        },
+        "candidate": {
+          "declared_dimension_bounds_m": [
+            [
+              0.25,
+              0.25
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "declared_volume_bounds_m3": [
+            0.09375,
+            0.09375
+          ],
+          "dimensions_m": [
+            250.0,
+            500.0,
+            750.0
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 1,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 12,
+            "vertex_count": 8
+          },
+          "volume_m3": 93750000.0
+        },
+        "delta": {
+          "dimensions_m": [
+            249.75,
+            499.5,
+            749.25
+          ],
+          "topology": {
+            "boundary_edges": 0,
+            "components": 0,
+            "degenerate_faces": 0,
+            "duplicate_faces": 0,
+            "inconsistent_orientation_edges": 0,
+            "non_manifold_edges": 0,
+            "non_manifold_vertices": 0,
+            "triangle_count": 0,
+            "vertex_count": 0
+          },
+          "volume_m3": 93749999.90625
+        }
+      },
+      "ordinal": 3,
+      "pivot_status": "PASS",
+      "reason": "independently_recomputed_fixture_gate",
+      "receipts": {
+        "required": 24,
+        "verified": 24
+      },
+      "verdict": "FAIL",
+      "verified_input_bytes": 2717
+    }
+  ],
+  "manufacturing_certified": false,
+  "mode": "offline_fixture",
+  "schema": "geometry-gate.batch-public.v1",
+  "source_authenticated": false,
+  "timing_scope": "actual_local_selected_batch_diagnostic_before_export",
+  "verdict": "FAIL",
+  "verified_input_bytes": 8095,
+  "verified_input_items": 3,
+  "version": "0.2"
+}

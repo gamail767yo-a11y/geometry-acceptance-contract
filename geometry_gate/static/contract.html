@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{{HASH}}'; img-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Geometry Acceptance Contract — Fixture review</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to geometry review</a>
+<header class="mast">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l12 7v12l-12 7-12-7V10zM4 10l12 7 12-7M16 17v12M9 13v-6l12 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><div><strong>Geometry Contract</strong><span>Acceptance evidence review</span></div></div>
+  <nav aria-label="Report sections"><a href="#metrics">Measurements</a><a href="#checks">Checks</a><a href="#scope">Scope</a></nav>
+  <span class="mode">Offline fixture</span>
+</header>
+<main id="main">
+ <div class="hero">
+  <div><p class="eyebrow">Geometry acceptance / Recorded comparison</p><h1>Inspect the geometry.<br><span>Not just the file.</span></h1><p class="dek">Compare declared dimensions, eligible volume evidence, topology and protected local references. Unsupported checks stay unknown.</p></div>
+  <aside id="verdict" class="verdict"><span>Fixture decision</span><strong id="verdict-word">HOLD</strong><p id="verdict-detail"></p><div id="decision-binding" class="decision-binding"></div><div id="state-counts" class="state-counts"></div></aside>
+ </div>
+ <div class="boundary-bar"><div><strong>Acceptance is a bounded fixture check, not certification.</strong><p>Not a manufacturing, engineering, structural, printability or solid-quality assessment. No model is promoted or modified.</p></div><button type="button" disabled>Accept / export unavailable</button></div>
+ <section id="metrics" aria-labelledby="metrics-title">
+  <div class="section-head"><div><p class="eyebrow">01 / Recorded metrics</p><h2 id="metrics-title">Recorded policy measurements &amp; topology</h2><p class="section-note">Policy observations only. Metres (m), cubic metres (m³) and explicit unitless counts. Unknown is never zero.</p></div><span class="tag">Fixture evidence</span></div>
+  <div id="measurement-grid" class="measurement-grid"></div>
+  <div id="metric-note" class="metric-note"></div>
+ </section>
+ <section id="checks" aria-labelledby="checks-title">
+  <div class="section-head"><div><p class="eyebrow">02 / Contract checks</p><h2 id="checks-title">Review each requirement</h2><p class="section-note">Separate preserved, changed and unverified observations. The summary does not replace the individual checks.</p></div><span id="total-checks" class="tag"></span></div>
+  <div class="workspace">
+   <section class="index" aria-label="Contract check ledger">
+    <div class="index-top"><h3>Policy check ledger</h3><span id="count-shown" role="status"></span></div>
+    <div class="filters" role="group" aria-label="Filter checks">
+     <button type="button" data-filter="all" aria-pressed="true" aria-controls="check-list">All</button>
+     <button type="button" data-filter="attention" aria-pressed="false" aria-controls="check-list">Needs review</button>
+     <button type="button" data-filter="pass" aria-pressed="false" aria-controls="check-list">Passed</button>
+    </div>
+    <p id="selection-note" role="status" class="selection-note"></p>
+    <div class="list-head"><span>Requirement</span><span>Policy result</span></div>
+    <div id="check-list"></div>
+   </section>
+   <section id="check-detail" class="detail" tabindex="-1" aria-label="Selected geometry check"></section>
+  </div>
+ </section>
+ <section id="scope" aria-labelledby="scope-title">
+  <div class="section-head"><div><p class="eyebrow">03 / Evidence binding</p><h2 id="scope-title">Scope &amp; limits</h2></div></div>
+  <div class="scope-grid">
+   <article><h3>Declared reference</h3><div id="scope-identities"></div></article>
+   <article><h3>Receipt evidence boundary</h3><div id="receipt-detail"></div><p id="binding-note"></p><p>Fixture evidence refers only to the selected object and its bounded analytic checks. Unsupported topology, missing observations, or ambiguous transformations are not approved by default.</p></article>
+  </div>
+ </section>
+ <footer><span>Geometry Contract · Offline synthetic evidence</span><span>Read-only · No raw model or coordinates · No external action</span></footer>
+</main>
+<noscript>This local report uses JavaScript to present synthetic geometry evidence. No asset, external source or action is connected.</noscript>
+<script id="geometry-model" type="application/json">{{MODEL}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>
