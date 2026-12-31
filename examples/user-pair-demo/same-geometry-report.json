@@ -1,0 +1,250 @@
+{
+  "authorized": false,
+  "baseline": {
+    "dimension_bounds_m": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "dimensions_m": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "measurement_binding_available": true,
+    "sha256": "2c572a10060bbfebe13ede54d11702688e15acfb70a767a66d32ee5dafe2f542",
+    "signed_derived_volume_m3": 1.0,
+    "size_bytes": 728,
+    "topology": {
+      "boundary_edges": 0,
+      "components": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "inconsistent_orientation_edges": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "triangle_count": 4,
+      "vertex_count": 4
+    },
+    "volume_bounds_m3": [
+      1.0,
+      1.0
+    ]
+  },
+  "candidate": {
+    "dimension_bounds_m": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "dimensions_m": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "measurement_binding_available": true,
+    "sha256": "51f24d0fffb6b584e5f978d718dc476cfbec0dfad43f9e8ccc0ae4340da91a0b",
+    "signed_derived_volume_m3": 1.0,
+    "size_bytes": 724,
+    "topology": {
+      "boundary_edges": 0,
+      "components": 1,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "inconsistent_orientation_edges": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "triangle_count": 4,
+      "vertex_count": 4
+    },
+    "volume_bounds_m3": [
+      1.0,
+      1.0
+    ]
+  },
+  "check_counts": {
+    "FAIL": 0,
+    "HOLD": 0,
+    "PASS": 24
+  },
+  "checks": [
+    {
+      "node_index": null,
+      "reason": "contract_valid",
+      "rule_id": "contract",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "artifact_binding_matched",
+      "rule_id": "baseline_binding",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "static_geometry_measured",
+      "rule_id": "baseline_geometry",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "indexed_closed_component_observed",
+      "rule_id": "baseline_topology",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "dimension_bounds_match",
+      "rule_id": "baseline_dimensions",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "volume_bounds_match",
+      "rule_id": "baseline_volume",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "artifact_binding_matched",
+      "rule_id": "candidate_binding",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "static_geometry_measured",
+      "rule_id": "candidate_geometry",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "indexed_closed_component_observed",
+      "rule_id": "candidate_topology",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "dimension_bounds_match",
+      "rule_id": "candidate_dimensions",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "volume_bounds_match",
+      "rule_id": "candidate_volume",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "static_node_inventory_preserved",
+      "rule_id": "node_inventory",
+      "status": "PASS"
+    },
+    {
+      "node_index": null,
+      "reason": "declared_mesh_scope_valid",
+      "rule_id": "allowance_inventory",
+      "status": "PASS"
+    },
+    {
+      "node_index": 0,
+      "reason": "hierarchy_preserved",
+      "rule_id": "node_hierarchy",
+      "status": "PASS"
+    },
+    {
+      "node_index": 0,
+      "reason": "transform_preserved",
+      "rule_id": "local_transform",
+      "status": "PASS"
+    },
+    {
+      "node_index": 0,
+      "reason": "transform_preserved",
+      "rule_id": "world_transform",
+      "status": "PASS"
+    },
+    {
+      "node_index": 0,
+      "reason": "transform_preserved",
+      "rule_id": "pivot_origin",
+      "status": "PASS"
+    },
+    {
+      "node_index": 0,
+      "reason": "mesh_identity_preserved",
+      "rule_id": "mesh_identity",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "hierarchy_preserved",
+      "rule_id": "node_hierarchy",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "transform_preserved",
+      "rule_id": "local_transform",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "transform_preserved",
+      "rule_id": "world_transform",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "transform_preserved",
+      "rule_id": "pivot_origin",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "mesh_identity_preserved",
+      "rule_id": "mesh_identity",
+      "status": "PASS"
+    },
+    {
+      "node_index": 1,
+      "reason": "world_bounds_preserved",
+      "rule_id": "world_bounds",
+      "status": "PASS"
+    }
+  ],
+  "contract_file_sha256": "1682bea9e67a8e547c9b80090f76616905c2c3af1b0b9799901cda75769b82a1",
+  "contract_fingerprint": "38299604a844f315e089ce6832710a141d3c0fd844c680c9471e30642ac7faf6",
+  "engineering_certified": false,
+  "independent_witness": false,
+  "manufacturing_certified": false,
+  "metric_profile": "static-glb-2.0-single-component-signed-v1",
+  "mode": "local_user_selected",
+  "parser_profile": "glb2-static-indexed-v1",
+  "schema": "geometry-gate.user-comparison.v1",
+  "source_authenticated": false,
+  "tolerance": {
+    "length_m": 1e-08,
+    "matrix_abs": 1e-08,
+    "volume_m3": 1e-08
+  },
+  "verdict": "PASS"
+}

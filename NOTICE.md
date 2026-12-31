@@ -16,5 +16,7 @@ a prior genuine local-browser report capture, original English script and
 synthetic system speech; no music, downloaded model, third-party recording
 or proprietary font file is included.
 
-The package is an offline preview, not a real-world geometry, structural,
+The new v0.3 user-pair example is an original mathematical tetrahedron and
+actual local CLI reports; no private or third-party asset was used. The
+package is an offline preview, not a real-world geometry, structural,
 manufacturing, safety or source-authentication certification.

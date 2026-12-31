@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geometry-acceptance-contract"
+version = "0.3.0rc1"
+description = "Local static GLB pair comparison: dimensions, topology, signed-derived volume and authored origins"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["gltf", "glb", "3d", "geometry", "regression", "validation"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/gamail767yo-a11y/geometry-acceptance-contract"
+Issues = "https://github.com/gamail767yo-a11y/geometry-acceptance-contract/issues"
+
+[project.scripts]
+geometry-pair = "geometry_gate.user_pair:main"
+
+[tool.setuptools]
+packages = ["geometry_gate"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+geometry_gate = ["static/*.html", "static/*.css", "static/*.js"]

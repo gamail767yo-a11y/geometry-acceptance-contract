@@ -15,3 +15,8 @@ new-*/
 .env
 .env.*
 .DS_Store
+# Local user-pair contracts and observations can contain sensitive model metadata.
+baseline-observed.json
+pair-contract.json
+pair-comparison.html
+new-intent.json

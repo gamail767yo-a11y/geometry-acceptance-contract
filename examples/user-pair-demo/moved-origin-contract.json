@@ -1,0 +1,58 @@
+{
+  "allowed_mesh_changes": [],
+  "baseline": {
+    "dimension_bounds_m": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "revision_id": "selected-baseline",
+    "sha256": "2c572a10060bbfebe13ede54d11702688e15acfb70a767a66d32ee5dafe2f542",
+    "volume_bounds_m3": [
+      1.0,
+      1.0
+    ]
+  },
+  "candidate": {
+    "dimension_bounds_m": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "revision_id": "selected-candidate",
+    "sha256": "f51486b7d1392e5fe689dc1fae355417a1f126e25ebce20846795b39d7818bce",
+    "volume_bounds_m3": [
+      1.0,
+      1.0
+    ]
+  },
+  "protected_nodes": [
+    0,
+    1
+  ],
+  "schema": "geometry-gate.contract.v1",
+  "tolerance": {
+    "length_m": 1e-08,
+    "matrix_abs": 1e-08,
+    "volume_m3": 1e-08
+  },
+  "units": "metres"
+}
