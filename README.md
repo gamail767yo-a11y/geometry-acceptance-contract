@@ -2,11 +2,31 @@
 
 **A contract for what actually arrived, not what a generator said it delivered.**
 
-`v0.2` · Offline preview · Python 3.12 · Standard-library runtime · Synthetic static GLB
+`v0.3.0rc1 candidate` · Local user-selected static GLB · Python 3.12+ · No runtime packages · MIT
 
 Geometry Acceptance Contract compares exact selected static GLB revisions against a predeclared contract. It measures the actual world-space indexed triangles and protects node hierarchy and local/world transforms, rather than treating a successful export as evidence that its dimensions, volume or pivot survived.
 
 A generated shape may look unchanged while its authored origin moves. A model can be 1,000 times too large. An open mesh can make a volume check unreliable. The gate keeps those three different problems visible.
+
+## Inspect, plan, compare your own export
+
+**New in v0.3:** explicitly choose two supported local GLB files, draft preservation expectations from the **baseline only**, pin the contract, and compare the actual bytes. No account, upload, renderer or model calls. Exit codes distinguish measured regressions from unknown evidence.
+
+```sh
+python -m geometry_gate.user_pair inspect --glb before.glb
+python -m geometry_gate.user_pair plan-preservation --baseline before.glb --candidate after.glb > pair-contract.json
+PIN=$(python -c 'import hashlib; print(hashlib.sha256(open("pair-contract.json","rb").read()).hexdigest())')
+python -m geometry_gate.user_pair compare --baseline before.glb --candidate after.glb \
+  --contract pair-contract.json --contract-sha256 "$PIN" --format text
+```
+
+Review your intent **before pinning**. The first example checks strict geometry preservation; for intended edits, supply independent dimension/volume ranges and exact node mesh allowances. See the [complete quickstart](docs/user-pair-quickstart.md). Optional local package install: `python -m pip install .` then `geometry-pair --help` (no runtime dependencies; build tooling needed).
+
+**Real local sample result, original decorative tetrahedron:** a changed authored origin with compensated geometry still measures **1 × 2 × 3 m** and **1 m³**, but returns **FAIL** (six failed checks). A metadata-only revision returns **PASS** (24/24). [Reproduce the two actual examples](examples/user-pair-demo/README.md) · [FAIL report JSON](examples/user-pair-demo/moved-origin-report.json) · [Download standalone local HTML](examples/user-pair-demo/moved-origin-report.html).
+
+`compare` returns `0 = PASS`, `1 = FAIL`, `2 = HOLD`. Add `--format json` or `--format html`. The new path reports actual local measurements, **not** the historical synthetic receipt workflow. A held observation is never accepted. Supported format is still narrow: geometry-only static indexed GLB, no textures, other attributes, extensions, animation, skinning, or external resources. Typical complete Blender exports may HOLD. No engineering certification, deployment authority, model repair or general glTF validity claim.
+
+## Historical fixture report (v0.2)
 
 ![Actual browser capture of the packaged six-pair mixed report showing HOLD, 2 PASS, 3 FAIL, 1 HOLD](docs/media/batch-dashboard.png)
 
@@ -18,14 +38,14 @@ A generated shape may look unchanged while its authored origin moves. A model ca
 
 | Check | What the preview does |
 | --- | --- |
-| Exact selection | Pin contract, selected GLB bytes, revisions and receipt inventory by SHA-256; fixed filenames and bounded local reads. |
+| Exact selection | Pin the reviewed contract and selected GLB byte identities by SHA-256; v0.2 additionally models synthetic receipt inventory. |
 | World dimensions | Compute AABB extents and compare declared metre ranges and deltas. |
 | Eligible volume | Measure signed-derived triangle volume only for the supported narrow topology; unreliable values remain unknown. |
 | Indexed topology | Report boundary/non-manifold edges and vertices, duplicate and degenerate faces, orientation and components. |
 | Authored origin | Preserve the exact reachable node hierarchy and local/world transforms, even when compensated child geometry looks unchanged. |
 | Batch decisions | Evaluate up to eight selected pairs independently (64 MiB declared total), retain failures and unknowns, export redacted JSON and a responsive offline HTML report. |
 
-## Quickstart
+## Historical v0.2 fixture quickstart
 
 From the repository root on a POSIX system with Python 3.12. No runtime package install, API key, network service, model download or viewer is required.
 
@@ -86,7 +106,7 @@ Open the packaged [mixed report](examples/batch-v02/mixed/report/batch-preview.h
 
 ## Scope & important limitations
 
-This is an intentionally narrow **offline research prototype using original benign static decorative box/prism fixtures**. It does not validate general CAD, STEP/BRep, animations, skins, sparse accessors, external URIs, unsupported extensions or arbitrary glTF assets. It cannot repair models, weld vertices, prove self-intersection absence, compute physical solid union, certify manufacturing or engineering safety, authenticate real-owner approval, or automatically promote/export any object. Report aliases and SHA-256 pins establish scoped identity, not authenticity. No media, assets or competitor code are downloaded or copied. No user geometry is opened during the demonstration.
+The historic v0.2 path is an **offline research prototype using original benign static decorative box/prism fixtures**. The new v0.3 candidate permits read-only explicitly chosen local files within exactly the same static parser and policy profile; it does not broaden format support or create real trusted receipts. It does not validate general CAD, STEP/BRep, animations, skins, sparse accessors, external URIs, unsupported extensions or arbitrary glTF assets. It cannot repair models, weld vertices, prove self-intersection absence, compute physical solid union, certify manufacturing or engineering safety, authenticate real-owner approval, or automatically promote/export any object. Report aliases and SHA-256 pins establish scoped identity, not authenticity. No media, assets or competitor code are downloaded or copied. Examples use original mathematical geometry; the new user-pair CLI only reads the exact local files the user selects.
 
 ## Development
 
@@ -94,10 +114,10 @@ This is an intentionally narrow **offline research prototype using original beni
 python3 -m unittest discover -s tests -v
 ```
 
-Node.js is also needed for the deterministic browser DOM harness invoked by the tests. The release sources are from the independently reviewed v0.2 R2, with 108/108 tests in its reference environment. See [verification and provenance](docs/release-verification.md) for exact testing scope; CI on other platforms is not claimed until observed.
+Node.js is also needed for the deterministic browser DOM harness invoked by the tests. The unchanged v0.2 R2 source and its 108-test regression suite are preserved; the new candidate adds selected-user workflow tests. Independent v0.3 review is still required. See [verification and provenance](docs/release-verification.md) for exact testing scope; CI on other platforms is not claimed until observed.
 
 ## Motivation and reference
 
-Earlier public issue reports describe volume/scale discrepancies and lost origins after export: [#995](https://github.com/wrong-nebula/sculta/issues/995), [#989](https://github.com/wrong-nebula/sculta/issues/989), [#997](https://github.com/wrong-nebula/sculta/issues/997), [#976](https://github.com/wrong-nebula/sculta/issues/976). Those are reports, not reproduced defects or claims about the referenced product. The format reference is the [Khronos glTF 2.0 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html). Geometry Acceptance Contract is an original, independent implementation with no affiliation or copied assets.
+Public issue reports describe volume discrepancies, conversion changes and lost origins after export: [#995](https://github.com/wrong-nebula/sculta/issues/995), [#989](https://github.com/wrong-nebula/sculta/issues/989), [#997](https://github.com/wrong-nebula/sculta/issues/997), [#976](https://github.com/wrong-nebula/sculta/issues/976). Those are reports, not reproduced defects or claims about the referenced product. The [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator) checks format validity; the [glTF Asset Auditor](https://github.com/KhronosGroup/gltf-asset-auditor) checks schema-defined single-asset requirements. Geometry Acceptance complements those tools with explicit pinned pair comparison and separate HOLD semantics, not general validity coverage. The format reference is the [Khronos glTF 2.0 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html). Geometry Acceptance Contract is an original, independent implementation with no affiliation or copied assets.
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license for original project material](LICENSE) · [Notices](NOTICE.md)

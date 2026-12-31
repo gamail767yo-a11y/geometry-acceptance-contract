@@ -1,7 +1,8 @@
 # Security
 
-Supported scope: offline preview v0.2, bounded selected benign decorative
-static fixtures only. This is not a sandbox for untrusted same-UID code,
+Supported scope: historical offline fixture preview v0.2 and candidate v0.3
+read-only selection of explicit bounded local geometry-only GLB files. The
+new user-pair output has no synthetic receipt or independent witness. This is not a sandbox for untrusted same-UID code,
 authenticated access control, real engineering validation or a file-repair tool.
 
 Report reproducible vulnerabilities using a GitHub private vulnerability
