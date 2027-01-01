@@ -8,6 +8,30 @@ Geometry Acceptance Contract compares exact selected static GLB revisions agains
 
 A generated shape may look unchanged while its authored origin moves. A model can be 1,000 times too large. An open mesh can make a volume check unreliable. The gate keeps those three different problems visible.
 
+## See the measured result before installing anything
+
+The included original decorative tetrahedron has **1 × 2 × 3 m** dimensions and **1 m³** eligible signed-derived volume in both revisions. Its moved origin is compensated in the vertex positions, so the world-space geometry stays in place.
+
+- **FAIL — 18 PASS / 6 FAIL:** the authored origin, transforms and exact mesh identity changed. [Actual FAIL report JSON](examples/user-pair-demo/moved-origin-report.json).
+- **PASS — 24/24:** a separate metadata-only revision preserves the geometry and transforms. [Actual PASS report JSON](examples/user-pair-demo/same-geometry-report.json).
+
+[Download the standalone FAIL report HTML](examples/user-pair-demo/moved-origin-report.html) and open it locally; GitHub's file view is not an HTML host. These are actual measurements of the supplied benign synthetic files, not a production geometry benchmark.
+
+### Run this exact example without your own GLB files
+
+On Linux or macOS with Python 3.12+, from a fresh checkout of this repository, run the comparison against the already included, pinned example contract (no runtime dependency install or renderer):
+
+```sh
+D=examples/user-pair-demo
+python3 -B -m geometry_gate.user_pair compare \
+  --baseline "$D/baseline.glb" --candidate "$D/moved-origin.glb" \
+  --contract "$D/moved-origin-contract.json" \
+  --contract-sha256 7033f65c70c4b10d0ee9ed086bd2f04b87ade6dd6381dcbb03979600feec211c \
+  --format text
+```
+
+Expect exit **1 (FAIL)**, six failed checks and the unchanged dimensions/volume above. The example is deliberately failing; it writes no report file. [Reproduce both examples and their original inputs](examples/user-pair-demo/README.md).
+
 ## Inspect, plan, compare your own export
 
 **New in v0.3:** explicitly choose two supported local GLB files, draft preservation expectations from the **baseline only**, pin the contract, and compare the actual bytes. No account, upload, renderer or model calls. Exit codes distinguish measured regressions from unknown evidence.
@@ -21,8 +45,6 @@ python -m geometry_gate.user_pair compare --baseline before.glb --candidate afte
 ```
 
 Review your intent **before pinning**. The first example checks strict geometry preservation; for intended edits, supply independent dimension/volume ranges and exact node mesh allowances. See the [complete quickstart](docs/user-pair-quickstart.md). Optional local package install: `python -m pip install .` then `geometry-pair --help` (no runtime dependencies; build tooling needed).
-
-**Real local sample result, original decorative tetrahedron:** a changed authored origin with compensated geometry still measures **1 × 2 × 3 m** and **1 m³**, but returns **FAIL** (six failed checks). A metadata-only revision returns **PASS** (24/24). [Reproduce the two actual examples](examples/user-pair-demo/README.md) · [FAIL report JSON](examples/user-pair-demo/moved-origin-report.json) · [Download standalone local HTML](examples/user-pair-demo/moved-origin-report.html).
 
 `compare` returns `0 = PASS`, `1 = FAIL`, `2 = HOLD`. Add `--format json` or `--format html`. The new path reports actual local measurements, **not** the historical synthetic receipt workflow. A held observation is never accepted. Supported format is still narrow: geometry-only static indexed GLB, no textures, other attributes, extensions, animation, skinning, or external resources. Typical complete Blender exports may HOLD. No engineering certification, deployment authority, model repair or general glTF validity claim.
 
